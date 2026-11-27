@@ -14,6 +14,10 @@ config/name="82-0 Draft Game"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameData="*uid://4mgtjnrawyx4"
+
 [display]
 
 window/size/viewport_width=1280
