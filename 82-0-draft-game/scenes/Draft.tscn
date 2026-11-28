@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://p6l60l6n4if6"]
+
+[node name="Draft" type="Control" unique_id=1537811883]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="ColorRect" parent="." unique_id=351242583]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+
+[node name="Margin" type="MarginContainer" parent="." unique_id=1773530809]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="Main" type="VBoxContainer" parent="Margin" unique_id=1311728620]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="Header" type="HBoxContainer" parent="Margin/Main" unique_id=707390286]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Margin/Main/Header" unique_id=1117955289]
+layout_mode = 2
+text = "82-0"
+
+[node name="Spacer" type="Control" parent="Margin/Main/Header" unique_id=1332032119]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BestLabel" type="Label" parent="Margin/Main/Header" unique_id=41877840]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Best: None Yet"
+
+[node name="Columns" type="HBoxContainer" parent="Margin/Main" unique_id=1138107340]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 40
+
+[node name="LineupBox" type="VBoxContainer" parent="Margin/Main/Columns" unique_id=207485014]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+
+[node name="LineupTitle" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1320546763]
+layout_mode = 2
+text = "STARTING FIVE"
+
+[node name="LineupList" type="VBoxContainer" parent="Margin/Main/Columns/LineupBox" unique_id=1024213768]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="TeamRatingLabel" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1193114986]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Team Rating : -"
+
+[node name="DraftBox" type="VBoxContainer" parent="Margin/Main/Columns" unique_id=746321373]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SpinRow" type="HBoxContainer" parent="Margin/Main/Columns/DraftBox" unique_id=2016643477]
+layout_mode = 2
+
+[node name="SpinButton" type="Button" parent="Margin/Main/Columns/DraftBox/SpinRow" unique_id=1595297443]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+text = "Spin"
+
+[node name="TeamInfo" type="VBoxContainer" parent="Margin/Main/Columns/DraftBox/SpinRow" unique_id=340616586]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TeamNameLabel" type="Label" parent="Margin/Main/Columns/DraftBox/SpinRow/TeamInfo" unique_id=1989294951]
+unique_name_in_owner = true
+layout_mode = 2
+text = "No team yet"
+
+[node name="TeamFromLabel" type="Label" parent="Margin/Main/Columns/DraftBox/SpinRow/TeamInfo" unique_id=64623599]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="MessageLabel" type="Label" parent="Margin/Main/Columns/DraftBox" unique_id=1813440540]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Pick 1 of 5"
+
+[node name="PlayerScroll" type="ScrollContainer" parent="Margin/Main/Columns/DraftBox" unique_id=1892046682]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PlayerList" type="VBoxContainer" parent="Margin/Main/Columns/DraftBox/PlayerScroll" unique_id=1896483283]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SeasonButton" type="Button" parent="Margin/Main/Columns/DraftBox" unique_id=2124113886]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+text = "Play the season"
