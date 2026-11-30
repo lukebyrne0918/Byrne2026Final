@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://p6l60l6n4if6"]
 
+[ext_resource type="Script" uid="uid://cv0mr0ayh11nt" path="res://Scripts/draft.gd" id="1_kmef6"]
+
 [node name="Draft" type="Control" unique_id=1537811883]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_kmef6")
 
 [node name="Background" type="ColorRect" parent="." unique_id=351242583]
 layout_mode = 1
@@ -62,9 +65,10 @@ layout_mode = 2
 layout_mode = 2
 text = "STARTING FIVE"
 
-[node name="LineupList" type="VBoxContainer" parent="Margin/Main/Columns/LineupBox" unique_id=1024213768]
+[node name="LineupLabel" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1807402778]
 unique_name_in_owner = true
 layout_mode = 2
+text = "PG       Open"
 
 [node name="TeamRatingLabel" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1193114986]
 unique_name_in_owner = true
@@ -104,14 +108,33 @@ unique_name_in_owner = true
 layout_mode = 2
 text = "Pick 1 of 5"
 
-[node name="PlayerScroll" type="ScrollContainer" parent="Margin/Main/Columns/DraftBox" unique_id=1892046682]
+[node name="PlayerList" type="ItemList" parent="Margin/Main/Columns/DraftBox" unique_id=700902593]
+unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="PlayerList" type="VBoxContainer" parent="Margin/Main/Columns/DraftBox/PlayerScroll" unique_id=1896483283]
-unique_name_in_owner = true
+[node name="DraftButtons" type="HBoxContainer" parent="Margin/Main/Columns/DraftBox" unique_id=200861068]
 layout_mode = 2
-size_flags_horizontal = 3
+
+[node name="PGButton" type="Button" parent="Margin/Main/Columns/DraftBox/DraftButtons" unique_id=1999258072]
+layout_mode = 2
+text = "Draft at PG"
+
+[node name="SGButton" type="Button" parent="Margin/Main/Columns/DraftBox/DraftButtons" unique_id=1152456124]
+layout_mode = 2
+text = "Draft at SG"
+
+[node name="SFButton" type="Button" parent="Margin/Main/Columns/DraftBox/DraftButtons" unique_id=19904822]
+layout_mode = 2
+text = "Draft at SF"
+
+[node name="PFButton" type="Button" parent="Margin/Main/Columns/DraftBox/DraftButtons" unique_id=563083918]
+layout_mode = 2
+text = "Draft at PF"
+
+[node name="CButton" type="Button" parent="Margin/Main/Columns/DraftBox/DraftButtons" unique_id=1754003226]
+layout_mode = 2
+text = "Draft at C"
 
 [node name="SeasonButton" type="Button" parent="Margin/Main/Columns/DraftBox" unique_id=2124113886]
 unique_name_in_owner = true

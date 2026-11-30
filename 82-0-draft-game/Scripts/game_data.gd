@@ -7,9 +7,9 @@ extends Node
 const POSITIONS = ["PG", "SG", "SF", "PF", "C"]
 const OUT_OF_POSITION_PENALTY = 4
 const OPPONENT_AVERAGE = 83.5
+const OPPONENT_SPREAD = 3
 const STEEPNESS = 0.5
 const GAMES_IN_SEASON = 82
-const SAVE_PATH = "user://best_record.cfg"
 
 # ----- Data -----
 var teams = []
@@ -19,6 +19,8 @@ var players = []
 # or -1 if the spot is empty.
 var lineup = {"PG": -1, "SG": -1, "SF": -1, "PF": -1, "C": -1}
 
+# Most wins in one season since the game was opened (-1 = none yet).
+var best_wins = -1
 
 # _ready runs once, automatically, when the game starts.
 func _ready():
@@ -88,19 +90,3 @@ func get_team_rating():
 	if count == 0:
 		return 0.0
 	return total / count
-
-
-# Best record: saved in a small file on the player's computer.
-func load_best_wins():
-	var config = ConfigFile.new()
-	var error = config.load(SAVE_PATH)
-	if error != OK:
-		return -1
-	return config.get_value("records", "best_wins", -1)
-	
-
-func save_best_wins(wins):
-	if wins > load_best_wins():
-		var config = ConfigFile.new()
-		config.set_value("records", "best_wins", wins)
-		config.save(SAVE_PATH)
