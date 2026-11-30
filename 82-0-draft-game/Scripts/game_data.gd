@@ -1,6 +1,4 @@
-# game_data.gd
-# Shared by every screen. Holds the rules, the players, your lineup,
-# and helper functions. Registered as an autoload named GameData.
+
 extends Node
 
 # ----- Rules (change these to make the game easier or harder) -----
