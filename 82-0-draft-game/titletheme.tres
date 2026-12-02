@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://d2eccp3ellyhx"]
+
+[ext_resource type="FontFile" uid="uid://ds20ajp8f0gi4" path="res://fonts/BigShoulders_60pt-Black.ttf" id="1_ts8pf"]
+
+[resource]
+default_font = ExtResource("1_ts8pf")
+default_font_size = 96

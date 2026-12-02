@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://dxxwoqlhk8o66"]
+
+[ext_resource type="FontFile" uid="uid://bfehkp5s8aqul" path="res://fonts/IBMPlexMono-SemiBold.ttf" id="1_ctvwm"]
+
+[resource]
+default_font = ExtResource("1_ctvwm")
+default_font_size = 20

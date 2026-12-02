@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://gyntqoqy0hdo"]
+
+[ext_resource type="FontFile" uid="uid://ds20ajp8f0gi4" path="res://fonts/BigShoulders_60pt-Black.ttf" id="1_mcgqm"]
+
+[resource]
+default_font = ExtResource("1_mcgqm")
+default_font_size = 44

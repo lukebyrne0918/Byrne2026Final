@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://baa6e46jnqcbb"]
+
+[ext_resource type="FontFile" uid="uid://bfehkp5s8aqul" path="res://fonts/IBMPlexMono-SemiBold.ttf" id="1_mh6jp"]
+
+[resource]
+default_font = ExtResource("1_mh6jp")
+default_font_size = 64

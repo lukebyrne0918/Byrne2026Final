@@ -1,0 +1,9 @@
+[gd_resource type="Theme" format=3 uid="uid://w13rqtjajqri"]
+
+[ext_resource type="FontFile" uid="uid://bfehkp5s8aqul" path="res://fonts/IBMPlexMono-SemiBold.ttf" id="1_cjfk0"]
+[ext_resource type="FontFile" uid="uid://e18stiv3f2cg" path="res://fonts/IBMPlexSans-Regular.ttf" id="2_vj6dk"]
+
+[resource]
+default_font = ExtResource("2_vj6dk")
+default_font_size = 18
+Button/fonts/font = ExtResource("1_cjfk0")

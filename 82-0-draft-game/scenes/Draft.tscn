@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://p6l60l6n4if6"]
 
 [ext_resource type="Script" uid="uid://cv0mr0ayh11nt" path="res://Scripts/draft.gd" id="1_kmef6"]
+[ext_resource type="Theme" uid="uid://w13rqtjajqri" path="res://theme.tres" id="1_s0smu"]
+[ext_resource type="Theme" uid="uid://d2eccp3ellyhx" path="res://titletheme.tres" id="3_lf6y5"]
+[ext_resource type="Theme" uid="uid://dt537xg3ql4fc" path="res://BestTeamRatingLineupLabels.tres" id="4_l2ul2"]
+[ext_resource type="Theme" uid="uid://bvo1fobg534f6" path="res://LineupTitleTeamNameLabel.tres" id="5_u3ijj"]
+[ext_resource type="Theme" uid="uid://cgy5ui0jlgs4o" path="res://PlayerList.tres" id="6_4n6fj"]
 
 [node name="Draft" type="Control" unique_id=1537811883]
 layout_mode = 3
@@ -9,6 +14,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_s0smu")
 script = ExtResource("1_kmef6")
 
 [node name="Background" type="ColorRect" parent="." unique_id=351242583]
@@ -41,6 +47,7 @@ layout_mode = 2
 
 [node name="Title" type="Label" parent="Margin/Main/Header" unique_id=1117955289]
 layout_mode = 2
+theme = ExtResource("3_lf6y5")
 text = "82-0"
 
 [node name="Spacer" type="Control" parent="Margin/Main/Header" unique_id=1332032119]
@@ -50,6 +57,7 @@ size_flags_horizontal = 3
 [node name="BestLabel" type="Label" parent="Margin/Main/Header" unique_id=41877840]
 unique_name_in_owner = true
 layout_mode = 2
+theme = ExtResource("4_l2ul2")
 text = "Best: None Yet"
 
 [node name="Columns" type="HBoxContainer" parent="Margin/Main" unique_id=1138107340]
@@ -63,16 +71,19 @@ layout_mode = 2
 
 [node name="LineupTitle" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1320546763]
 layout_mode = 2
+theme = ExtResource("5_u3ijj")
 text = "STARTING FIVE"
 
 [node name="LineupLabel" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1807402778]
 unique_name_in_owner = true
 layout_mode = 2
+theme = ExtResource("4_l2ul2")
 text = "PG       Open"
 
 [node name="TeamRatingLabel" type="Label" parent="Margin/Main/Columns/LineupBox" unique_id=1193114986]
 unique_name_in_owner = true
 layout_mode = 2
+theme = ExtResource("4_l2ul2")
 text = "Team Rating : -"
 
 [node name="DraftBox" type="VBoxContainer" parent="Margin/Main/Columns" unique_id=746321373]
@@ -95,6 +106,7 @@ size_flags_horizontal = 3
 [node name="TeamNameLabel" type="Label" parent="Margin/Main/Columns/DraftBox/SpinRow/TeamInfo" unique_id=1989294951]
 unique_name_in_owner = true
 layout_mode = 2
+theme = ExtResource("5_u3ijj")
 text = "No team yet"
 
 [node name="TeamFromLabel" type="Label" parent="Margin/Main/Columns/DraftBox/SpinRow/TeamInfo" unique_id=64623599]
@@ -112,6 +124,7 @@ text = "Pick 1 of 5"
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
+theme = ExtResource("6_4n6fj")
 
 [node name="DraftButtons" type="HBoxContainer" parent="Margin/Main/Columns/DraftBox" unique_id=200861068]
 layout_mode = 2

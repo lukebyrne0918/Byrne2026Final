@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://byuu4wkkc702w"]
 
 [ext_resource type="Script" uid="uid://dwbw12obpwenh" path="res://Scripts/season.gd" id="1_668ix"]
+[ext_resource type="Theme" uid="uid://w13rqtjajqri" path="res://theme.tres" id="1_j2qvg"]
+[ext_resource type="Theme" uid="uid://d2eccp3ellyhx" path="res://titletheme.tres" id="3_ho0pr"]
+[ext_resource type="Theme" uid="uid://gyntqoqy0hdo" path="res://Verdict.tres" id="4_q3si5"]
+[ext_resource type="Theme" uid="uid://dxxwoqlhk8o66" path="res://Results.tres" id="5_7uu2h"]
 
 [node name="Season" type="Control" unique_id=1486950212]
 layout_mode = 3
@@ -9,6 +13,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_j2qvg")
 script = ExtResource("1_668ix")
 
 [node name="Background" type="ColorRect" parent="." unique_id=2147166869]
@@ -38,6 +43,7 @@ theme_override_constants/separation = 16
 
 [node name="Title" type="Label" parent="Margin/Main" unique_id=106696264]
 layout_mode = 2
+theme = ExtResource("3_ho0pr")
 text = "SEASON"
 
 [node name="RecordLabel" type="Label" parent="Margin/Main" unique_id=1505735233]
@@ -48,6 +54,7 @@ text = "0-0"
 [node name="VerdictLabel" type="Label" parent="Margin/Main" unique_id=1197624506]
 unique_name_in_owner = true
 layout_mode = 2
+theme = ExtResource("4_q3si5")
 
 [node name="StatsLabel" type="Label" parent="Margin/Main" unique_id=1720780474]
 unique_name_in_owner = true
@@ -56,6 +63,7 @@ layout_mode = 2
 [node name="ResultsText" type="RichTextLabel" parent="Margin/Main" unique_id=513804215]
 unique_name_in_owner = true
 layout_mode = 2
+theme = ExtResource("5_7uu2h")
 bbcode_enabled = true
 fit_content = true
 

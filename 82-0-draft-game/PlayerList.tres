@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://cgy5ui0jlgs4o"]
+
+[ext_resource type="FontFile" uid="uid://bfehkp5s8aqul" path="res://fonts/IBMPlexMono-SemiBold.ttf" id="1_dvdjf"]
+
+[resource]
+default_font = ExtResource("1_dvdjf")
+default_font_size = 18
