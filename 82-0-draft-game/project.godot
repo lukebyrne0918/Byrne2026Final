@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="82-0 Draft Game"
+run/main_scene="uid://p6l60l6n4if6"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
